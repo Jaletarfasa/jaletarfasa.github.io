@@ -68,6 +68,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .pillars .card h3{font-size:19px}
 .about .card p,.recog .card p{margin:10px 0 0;font-size:15.5px}
 .recog .card b{font-family:Literata,serif;font-size:30px;color:var(--hd);display:block;line-height:1.1}
+.hepe{margin:10px 0 0;padding-left:18px;font-size:15px}.hepe li{margin:0 0 6px}
 .about,.recog{grid-template-columns:repeat(2,minmax(0,1fr))}
 .about .tag{align-self:flex-start;margin-bottom:0}
 @media(min-width:1000px){.recog{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -358,7 +359,15 @@ footer a{color:#fff}
   <article class="card">
     <h3>HEPE</h3>
     <div class="meta">R engine and app · in development</div>
-    <p>Takes a discrete choice experiment from design to decision in one reproducible pipeline: survey design, choice models (multinomial, mixed and latent class logit), willingness to pay, and the link to multi-criteria and cost-effectiveness analysis. Every model fit is checked against a certified result before it is reported. Built and tested on one study so far; the version for any dataset is in progress.</p>
+    <p>Takes a stated-preference study from design to decision in one reproducible pipeline, with a point-and-click app on top.</p>
+    <ul class="hepe">
+      <li><b>Design and models:</b> DCE design, best-worst scaling and threshold technique; multinomial, mixed and latent class logit; willingness to pay.</li>
+      <li><b>Decision analysis:</b> multi-criteria weights, benefit-risk, cost-effectiveness with probabilistic sensitivity analysis, and budget impact.</li>
+      <li><b>Interpretation:</b> rule-based agents that explain each result from the numbers, plus an optional AI assistant that drafts plain-language narratives for different audiences.</li>
+      <li><b>Evidence retrieval (RAG):</b> pulls supporting literature from PubMed, Europe PMC and local documents to put results in context.</li>
+      <li><b>Reporting:</b> a decision brief and a Quarto report generated from the same run.</li>
+    </ul>
+    <p>Every model fit is checked against a certified result before it is reported. Built and tested on one study so far; the version for any dataset is in progress.</p>
     
   </article>
   <article class="card">
