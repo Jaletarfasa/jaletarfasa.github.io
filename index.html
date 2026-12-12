@@ -66,6 +66,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .ico{width:44px;height:44px;flex:none}
 /* home */
 .pillars .card h3{font-size:19px}
+.about .card p,.recog .card p{margin:10px 0 0;font-size:15.5px}
+.recog .card b{font-family:Literata,serif;font-size:30px;color:var(--hd);display:block;line-height:1.1}
+.about,.recog{grid-template-columns:repeat(2,minmax(0,1fr))}
+.about .tag{align-self:flex-start;margin-bottom:0}
+@media(min-width:1000px){.recog{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.about,.recog{grid-template-columns:minmax(0,1fr)}}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0 18px}
 .steps li{border-top:3px solid var(--line);padding:12px 0 18px;margin:0}
 .steps li.now{border-top-color:var(--coral)}
@@ -170,6 +176,16 @@ footer a{color:#fff}
   </figure>
 </div></header>
 
+<section class="band" id="about"><div class="wrap">
+  <div class="head"><h2>About</h2><p class="note">The problems I work on, where, how, and what I bring to a team.</p></div>
+  <div class="g4 about">
+    <article class="card"><span class="tag">The problem</span><p>Many public decisions involve things with no market price: a reliable tap, a cleaner street, healthier soil, a new treatment. Decision makers need to know what people value, and how much. Those numbers can mislead when answers are hypothetical, when respondents cannot read the survey, or when one group simply chooses less consistently than another.</p></article>
+    <article class="card"><span class="tag">Where</span><p>From 2014 to 2021 I led choice-experiment research in Ethiopia for EU-funded programmes and the James Hutton Institute: urban water and waste in Hawassa, water-harvesting ponds in Halaba, soil management and organic produce. Research stays at Eawag, Switzerland (2014) and the University of Waterloo (2016). PhD, VU Amsterdam (2019). In 2024, at the University of Calgary's Cumming School of Medicine, I worked on preference evidence to inform health technology coverage decisions.</p></article>
+    <article class="card"><span class="tag">How</span><p>I design the survey for the people answering it, including visual aids for respondents who cannot read. Then I test the numbers before anyone uses them: real purchases against hypothetical choices, scale against taste, and whether people attended to each attribute. The analysis is in R and reproduces.</p></article>
+    <article class="card"><span class="tag">What I bring</span><p>One person from design to decision: survey design, choice modelling, economic evaluation and causal inference. Results a policy or HTA team can act on, with the checks that show whether they hold.</p></article>
+  </div>
+</div></section>
+
 <section class="band"><div class="wrap">
   <div class="head"><h2>What I do</h2><p class="note">R first (apollo, tidyverse). Also Stata, SAS, Nlogit, SQL.</p></div>
   <div class="g4 pillars" id="pillars"></div>
@@ -177,7 +193,7 @@ footer a{color:#fff}
 
 <section class="band zone"><div class="wrap feature">
   <div>
-    <span class="tag">Latest paper · 2026</span>
+    <span class="tag">Latest paper · 2026 · Methods, health context</span>
     <h2>Taste or scale? Groups can look different when only their consistency differs</h2>
     <p class="cite"><i>Medical Decision Making</i>, 2026. Sole author. <a href="https://doi.org/10.1177/0272989X261453076">doi:10.1177/0272989X261453076</a></p>
     <p>On simulated data, two groups that appeared to value things differently differed only in scale (how consistently they choose), not in taste (what they value). Test scale before reading a subgroup difference as a preference difference.</p>
@@ -188,6 +204,16 @@ footer a{color:#fff}
 <section class="band"><div class="wrap">
   <div class="head"><h2>Path</h2><p class="note">From Addis Ababa to Amsterdam to Calgary.</p></div>
   <ol class="steps" id="path"></ol>
+</div></section>
+
+<section class="band zone" id="recognition"><div class="wrap">
+  <div class="head"><h2>Recognition</h2><p class="note">Citation count from OpenAlex, December 2026.</p></div>
+  <div class="g4 recog">
+    <div class="card"><b>167</b><p>citations across my 7 journal articles. Most cited: <i>Applied Economics</i>, 2013 (73).</p></div>
+    <div class="card"><b>Eawag</b><p>Fellowship, Swiss Federal Institute of Aquatic Science and Technology, 2014. Four-month research stay, where I wrote a PhD chapter.</p></div>
+    <div class="card"><b>Waterloo</b><p>Invited as Visiting Researcher, The Water Institute, University of Waterloo, Feb to Apr 2016, on the recommendation of Prof. Roy Brouwer.</p></div>
+    <div class="card"><b>Talks</b><p>International Water Week Amsterdam, Young Scientists Workshop (2011). Podium and poster at IAHPR and the Alberta Health Economics Support Group (2025).</p></div>
+  </div>
 </div></section>
 
 <section class="band dark"><div class="wrap">
@@ -205,7 +231,7 @@ footer a{color:#fff}
 
 <section class="band zone" id="featured"><div class="wrap two">
   <div>
-    <span class="tag">Published 2026</span>
+    <span class="tag">Published 2026 · Methods paper, health context</span>
     <h2>Taste or scale? Two groups can look different when only their consistency differs</h2>
     <p class="cite">“Taste or Scale? Methodological Approach to Health Preferences Comparison across Groups.” <i>Medical Decision Making</i>, 2026. Sole author. <a href="https://doi.org/10.1177/0272989X261453076">doi:10.1177/0272989X261453076</a></p>
     <p>Discrete choice experiments are widely used to compare health preferences across populations. A raw comparison can mislead: a group that chooses less consistently produces smaller coefficients, which looks like a group that cares less.</p>
@@ -226,7 +252,7 @@ footer a{color:#fff}
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="head"><h2>Field studies</h2><p class="note">Ethiopia, each with a methods result and a policy result.</p></div>
+  <div class="head"><h2>Field studies</h2><p class="note">Ethiopia: water, waste, soil and agriculture. Each with a methods result and a policy result.</p></div>
   <div class="grid" id="pgrid"></div>
 </div></section>
 
@@ -399,7 +425,7 @@ const S=[
  ['2016','Visiting Researcher','The Water Institute, University of Waterloo, Feb to Apr 2016'],
  ['2019','PhD Environmental Economics','Vrije Universiteit Amsterdam'],
  ['2023','Post-Diploma, Data Management and Analytics','Bow Valley College. Also Microsoft Certified: Azure Data Fundamentals (DP-900)'],
- ['2024','Postdoctoral Associate','University of Calgary, Cumming School of Medicine, Mar to Nov 2024. Expert Certificate, Health Economics, Aberdeen and Calgary'],
+ ['2024','Postdoctoral Associate','University of Calgary, Cumming School of Medicine, Mar to Nov 2024. Preference evidence to inform health technology coverage decisions. Expert Certificate, Health Economics, Aberdeen and Calgary'],
  ['2025','Data Analyst (freelance)','MAAY.LLT'],
  ['2026','Independent researcher','“Taste or Scale?” published in Medical Decision Making']
 ];
@@ -429,7 +455,7 @@ const P=[
   'Many respondents could not read, so half the sample received visual aids. Latent class models compared how closely farmers attended to the contract terms.',
   'The two halves gave significantly different results, and attributes shown with visual aids were attended to more. Survey communication changes the answer, which matters for anyone surveying low-literacy groups.',
   'Chapter 4 of my PhD dissertation, Vrije Universiteit Amsterdam, 2019'],
- ['bean','Testing hypothetical bias with real purchases','Organic haricot beans · <i>Canadian Journal of Agricultural Economics</i>, 2020',
+ ['bean','Testing hypothetical bias with real purchases','Agriculture · framed field experiment · organic haricot beans · <i>Canadian Journal of Agricultural Economics</i>, 2020',
   'Ran real and hypothetical choice experiments side by side, and compared them both between respondents and within the same respondent.',
   'Real willingness to pay was higher than stated. The bias appeared between respondents but not within them, which questions the between-respondent tests most of the literature relies on. Relevant to pricing and incentives for organic produce.',
   '<a href="https://doi.org/10.1111/cjag.12224">doi:10.1111/cjag.12224</a>'],
